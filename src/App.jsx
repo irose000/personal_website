@@ -7,7 +7,7 @@ function App() {
     fullName: "Ian Rose",
     title: "Software Engineer",
     email: "ian.kyle.rose@gmail.com",
-    phone: "+1 (925)482-4588",
+    phone: "(925)482-4588",
     linkedin: "https://www.linkedin.com/in/irose/",
     github: "https://github.com/irose000",
     wellfound: "https://wellfound.com/u/ian-rose-5",
