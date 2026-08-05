@@ -88,7 +88,7 @@ function App() {
             <div className="highlights-grid">
               <div className="highlight-card">
                 <span className="company">Forkast</span>
-                <span className="achievement">Solo designed and built automated trading system from scratch for prediction market liquidity</span>
+                <span className="achievement">Designed and built agentic AI trading platform with security-first architecture. Solo designed and built automated market-making system from scratch for prediction market liquidity</span>
               </div>
               <div className="highlight-card">
                 <span className="company">LMI Technologies</span>
